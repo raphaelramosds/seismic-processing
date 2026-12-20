@@ -43,8 +43,3 @@ plot(t, h, 'k', 'LineWidth', 1.2);
 title('h = f * q  (aproximacao da 2a derivada de f)');
 xlabel('tempo (s)');
 grid on;
-
-function y = ricker(t, fpeak)
-    a = (pi * fpeak .* t).^2;
-    y = (1 - 2 * a) .* exp(-a);
-end
